@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import { useEffect } from "react";
 
 import Navbar from "./components/Navbar";
+import WhatsAppButton from "./components/WhatsAppButton";
 import Accueil from "./pages/Accueil";
 import Apropos from "./pages/Apropos";
 import Services from "./pages/Services";
@@ -25,7 +26,7 @@ function ScrollToTop() {
 function App() {
   return (
     <BrowserRouter>
-      <ScrollToTop /> {/* 👈 AJOUTÉ */}
+      <ScrollToTop />
       <Navbar />
       <Routes>
         <Route path="/" element={<Accueil />} />
@@ -38,6 +39,8 @@ function App() {
         <Route path="/services/maintenance" element={<Maintenance />} />
         <Route path="/services/conseil-informatique" element={<Conseil />} />
       </Routes>
+
+      <WhatsAppButton />
     </BrowserRouter>
   );
 }
