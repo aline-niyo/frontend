@@ -204,9 +204,7 @@ function Apropos() {
         Contactez-nous pour découvrir comment nous pouvons collaborer.
       </p>
     </div>
-    <button className="cta-btn">
-      Contactez-Nous <span>›</span>
-    </button>
+      <a href="/contact" className="cta-btn">contactons-nous</a>
   </div>
 </div>
 {/* =====================================================
